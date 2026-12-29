@@ -1,6 +1,10 @@
 "use strict";
 /* Version téléphone : fonctionne seule, sans compte ni service extérieur */
-if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+// Nouvelle version : cherchée à chaque ouverture, appliquée dès que l'app est au repos
+if("serviceWorker"in navigator){const S=navigator.serviceWorker,avant=!!S.controller;let R=null,neuf=false;S.register("sw.js",{updateViaCache:"none"}).then(r=>R=r).catch(()=>{});
+  const pose=()=>{if(neuf&&!busy()&&route()==="accueil"&&$("#sheet").hidden)location.reload()};
+  S.addEventListener("controllerchange",()=>{if(avant){neuf=true;pose()}});
+  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){R?.update().catch(()=>{});pose()}})}
 navigator.storage?.persist?.().catch(()=>{});
 let INST=null;addEventListener("beforeinstallprompt",e=>{e.preventDefault();INST=e;if(route()==="accueil"&&!busy())render(true)});
 const posee=()=>matchMedia("(display-mode:standalone)").matches||navigator.standalone===true;
