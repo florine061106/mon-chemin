@@ -222,7 +222,7 @@ async sourate(){
   const{s,mode}=st,S=SUR[s-1];st.v=Math.min(Math.max(1,st.v),S[3]);
   if(mode==="lire")return[S[0],await SM.lire(s,S)];
   const E=[["memo","Écouter"],["reciter","Réciter"],["etude","Comprendre"]],k=E.findIndex(x=>x[0]===mode),[a,b]=rng(),u=unit(),n=S[3];
-  const h=`<button class="l" data-a="open:${s}:${a}:lire">← ${esc(S[0])}, lire tout le texte</button>
+  const h=`<button class="l" data-a="open:${s}:${a}:lire">Lire tout le texte</button>
   ${n>1?seg("unit",[["tout","Toute la sourate"],...(n>8?[["pas","Par 5 versets"]]:[]),["un","Un verset"]],u):""}
   <div class="row sp"><button data-a="v:-1" ${a<2||u==="tout"?"disabled":""} ${u==="tout"?'style="visibility:hidden"':""} aria-label="Avant">←</button><b>${lab()}</b><button data-a="v:1" ${b>=n||u==="tout"?"disabled":""} ${u==="tout"?'style="visibility:hidden"':""} aria-label="Après">→</button></div>
   <div class="steps">${E.map(([m,l],i)=>`<button data-a="mode:${m}" ${i===k?'aria-current="step"':""}><i>${i+1}</i>${l}</button>`).join("")}</div>`;
@@ -309,7 +309,7 @@ calendrier(){
   return["Calendrier",`<h1>${esc(hij(t))}</h1><p class="mut" style="margin-top:6px">${fd(t,{weekday:"long",day:"numeric",month:"long",year:"numeric"})}</p>
   <div class="box"><h3>Les jours blancs</h3><p style="margin-top:6px">Les 13, 14 et 15 de chaque mois lunaire, quand la lune éclaire toute la nuit. Le Prophète ﷺ recommandait de les jeûner. Prochain : <b>${dansJ(pb)}</b>.</p><button class="chk" role="checkbox" aria-checked="${!!son().blancs}" data-a="sadopte:blancs"><i>${son().blancs?"✓":""}</i><span>Me le rappeler dans ma journée, et la veille</span></button></div>
   <div class="row sp"><button data-a="cal:-1" aria-label="Mois précédent">←</button><b>${fd(f,{month:"long",year:"numeric"})}</b><button data-a="cal:1" aria-label="Mois suivant">→</button></div>
-  <div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:10px;text-align:center">${"lun mar mer jeu ven sam dim".split(" ").map(x=>`<span class="s mut">${x}</span>`).join("")}${"<span></span>".repeat(o)}${Array.from({length:nb},(_,i)=>{const d=add(f,i),[m,j]=num(d),ev=E.find(e=>e[0]===m&&e[1]===j),n=+d===+t;return`<span style="border-radius:8px;padding:6px 0;background:${n?"var(--cob)":ev?"var(--tur)":bl(m,j)?"var(--butter)":"var(--soft)"};color:${n?"#fff":ev?"var(--bg)":"inherit"}" ${ev?`title="${ev[2]}"`:""}><b>${i+1}</b><br><span style="font-size:13px">${j}</span></span>`}).join("")}</div><p class="s mut" style="margin-top:8px">Grand chiffre : jour civil. Petit chiffre : jour hégirien. En jaune crème : les jours blancs.</p>
+  <div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:10px;text-align:center">${"lun mar mer jeu ven sam dim".split(" ").map(x=>`<span class="s mut">${x}</span>`).join("")}${"<span></span>".repeat(o)}${Array.from({length:nb},(_,i)=>{const d=add(f,i),[m,j]=num(d),ev=E.find(e=>e[0]===m&&e[1]===j),n=+d===+t;return`<span style="border-radius:8px;padding:6px 0;background:${n?"var(--cob)":ev?"var(--tur)":bl(m,j)?"var(--butter)":"var(--soft)"};color:${n?"#fff":ev?"var(--bg)":"inherit"}" ${ev?`title="${ev[2]}"`:""}><b>${i+1}</b><br><span style="font-size:13px">${j}</span></span>`}).join("")}</div><p class="s mut" style="margin-top:8px">Grand chiffre : jour civil. Petit chiffre : jour hégirien. En jaune : les jours blancs.</p>
   <h2>Prochaines dates</h2>${up.map(([d,n,i])=>li(i,esc(n),fd(d,{weekday:"long",day:"numeric",month:"long",year:"numeric"}),"noop",`<span class="s mut">${i?`dans ${i} j`:"aujourd'hui"}</span>`)).join("")}<p class="s mut" style="margin-top:12px">Calcul selon le calendrier d'Umm al-Qura (Arabie saoudite). Un jour d'écart est possible selon l'observation de la lune et le pays.</p>${li("12","Les mois et les fêtes","Leçon","go:e-calendrier")}${li("★","Jours et nuits à ne pas manquer","Épisode","go:e-nuitsfortes")}`]},
 async notes(){
   const N=[];for(const k in DB.m)if(/^n-\d+$/.test(k))for(const v in DB.m[k]){const x=DB.m[k][v];if(x.s||x.v||x.a||x.d||x.n||x.f?.length)N.push([+k.slice(2),v,x])}
@@ -393,8 +393,8 @@ const filtS=()=>SUR.map((s,j)=>[j+1,s]).filter(([j,s])=>nz(`${j}|${s[0]}|${s[2]}
 const voc=w=>`<div><dt>${esc(w[0])}</dt><span class="row"><span class="mini">${w[1]}</span><button data-a="ar:${esc(w[1])}" aria-label="Écouter ${esc(w[0])}" style="padding:4px 12px">▶</button></span><dd>${esc(w[2])}</dd></div>`;
 const nomsH=(a,b)=>`<div class="g">${NOMS.slice(a,b).map((n,i)=>{const k=a+i+1,o=DB.get("noms")[k];return`<button class="tile" data-a="nom:${k}" aria-pressed="${!!o}" style="${o?"background:var(--tur);color:var(--bg)":""}"><span class="mini" style="font-size:28px;${o?"color:inherit":""}">${n[1]}</span><span><b>${k}. ${n[0]}</b><br><span class="s">${n[2]}</span></span></button>`}).join("")}</div><p class="s mut" style="margin-top:10px">Touche un nom quand tu le connais.</p>`;
 function lex(f){const M={};EP.forEach(e=>e.w.forEach(w=>M[w[0].toLowerCase()]??=w));return Object.values(M).filter(w=>!f||(w[0]+w[1]+w[2]).toLowerCase().includes(f)).sort((a,b)=>a[0].replace(/^['(]/,"").localeCompare(b[0].replace(/^['(]/,""),"fr")).map(voc).join("")||`<p class="mut">Aucun mot trouvé.</p>`}
-const pager=(k,i,n)=>`<div class="row" style="gap:4px;margin:14px 0;flex-wrap:nowrap" aria-label="Étape ${i+1} sur ${n}">${Array.from({length:n},(_,j)=>`<span style="flex:1;height:6px;border-radius:3px;background:${j<=i?"var(--tur)":"var(--line)"}"></span>`).join("")}</div>`;
-const pbtn=(k,i,n)=>`<div class="row sp"><button data-a="set:${k}:${i-1}" ${i?"":"disabled"}>← Avant</button><span class="mut">${i+1} sur ${n}</span>${i<n-1?`<button class="p" data-a="set:${k}:${i+1}">Suivant →</button>`:`<button data-a="set:${k}:0">Recommencer</button>`}</div>`;
+const pager=(k,i,n)=>`<div class="row" style="gap:4px;margin:14px 0;flex-wrap:nowrap" aria-label="Étape ${i+1} sur ${n}">${Array.from({length:n},(_,j)=>`<span style="flex:1;height:6px;border-radius:3px;background:${j<=i?"var(--cob)":"var(--line)"}"></span>`).join("")}</div>`;
+const pbtn=(k,i,n)=>`<div class="row sp"><button data-a="set:${k}:${i-1}" ${i?"":"disabled"}>Avant</button><span class="mut">${i+1} sur ${n}</span>${i<n-1?`<button class="p" data-a="set:${k}:${i+1}">Suivant</button>`:`<button data-a="set:${k}:0">Recommencer</button>`}</div>`;
 function gsteps(n){const S=[[1,"niyya"],[1,"takbir"],[1,"ouverture"]];for(let r=1;r<=n;r++){S.push([r,"fatiha"]);if(r<3)S.push([r,"sourate"]);for(const k of["ruku","itidal","sujud1","jalsa","sujud2"])S.push([r,k]);if(r===2&&n>2)S.push([r,"tash1"])}S.push([n,"tash2"],[n,"salam"]);return S}
 function fig(p){const G={debout:["M120 52V112M120 112L112 178M120 112L128 178M120 66L104 88L122 92M120 66L136 88L120 92",120,32],mains:["M120 52V112M120 112L112 178M120 112L128 178M120 64L96 72L98 44M120 64L144 72L142 44",120,32],ruku:["M96 100L160 98M160 98L158 178M106 102L150 132",74,102],sujud:["M88 156L140 116L170 172M170 172H196M100 146L104 176",74,164],assis:["M118 84V146M118 146L170 160L112 176M118 100L148 144",118,62]}[p];
   return`<svg viewBox="0 0 240 196" role="img" aria-label="Position : ${p}" style="display:block;width:min(100%,280px);margin:8px auto"><path d="M20 180H220" stroke="var(--tur)" stroke-width="8" stroke-linecap="round"/><path d="${G[0]}" fill="none" stroke="var(--cobt)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><circle cx="${G[1]}" cy="${G[2]}" r="15" fill="var(--cobt)"/></svg>`}
@@ -403,6 +403,7 @@ function rose(q,h){return`<svg width="230" height="230" viewBox="-115 -115 230 2
 /* ---------- Routage et rendu ---------- */
 let hist=[],rn=0;
 const route=()=>decodeURIComponent(location.hash.slice(1))||"accueil";
+let derR=null,sens=1;
 async function render(keep){
   const r=route(),n=++rn,y=scrollY;let f;
   const op=keep?[...V.querySelectorAll("details")].map(d=>d.open):null;
@@ -412,6 +413,7 @@ async function render(keep){
   let o;try{o=await f()}catch(e){console.error(e);o=["Erreur",`<h1>Cette page n'a pas pu s'ouvrir</h1><p style="margin-top:10px">Vérifie ta connexion, puis réessaie.</p><button class="p" data-a="retry">Réessayer</button>`]}
   if(n!==rn)return;
   V.innerHTML=o[1].replace(/ ([?!:;»])(?=[\s<,.]|$)/g,"\u00a0$1").replace(/« /g,"«\u00a0");$("#ttl").textContent=o[0];
+  if(!keep&&r!==derR){V.className="";const T=["accueil","coran","priere","pas","douas"];if(derR!=null&&!T.includes(r)||sens<0){void V.offsetWidth;V.className=sens<0?"ar0":"av"}}derR=r;sens=1;
   if(op)V.querySelectorAll("details").forEach((d,i)=>{if(op[i]!=null)d.open=op[i]});
   const tab=/^(s-|coran|taj|madd|let)/.test(r)?"coran":/^(priere|guide|wudu|dhikr|reglages|facultatives|f-|seule|placer|h-)/.test(r)?"priere":/^(douas|d-|carnet)/.test(r)?"douas":/^(pas|e-|quiz|lexique|noms|calendrier|sunna|revue|podcasts|r-|nawawi)/.test(r)?"pas":r==="accueil"?"accueil":"";
   document.querySelectorAll("#nav button").forEach(b=>b.dataset.a==="go:"+tab?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
@@ -419,13 +421,13 @@ async function render(keep){
   sync();barre();teinte();scrollTo(0,keep?y:0);if(st.ouv&&r==="priere"){const d=V.querySelector(`[data-k=${st.ouv}]`);st.ouv="";if(d){d.open=true;d.scrollIntoView({block:"center"})}}
 }
 function go(r){$("#sheet").hidden=true;if(route()===r)return render();hist.push(route());location.hash=r}
-addEventListener("hashchange",()=>{if(!/^s-/.test(route()))stopA();if(REC.on)finish();render()});
+addEventListener("hashchange",()=>{$("#sheet").hidden=true;if(!/^s-/.test(route()))stopA();if(REC.on)finish();render()});
 const upd=()=>render(true);
 function openS(s,v,m,u){Object.assign(st,{s:+s,v:+v,more:m==="lire"?40:20,mode:m||st.mode,unit:u||(+s===2&&+v===255?"un":"")});if(m==="reciter"&&!u&&+v>1)st.unit="un";setPref("ls",+s);setPref("lv",+v);setPref("lm",st.mode);if(aud(+s,+v))abuf(+s,+v).catch(()=>{});go("s-"+s)}
 const shuf=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
 let lastTap=0;
 const ACT={
-  go,back(){const p=hist.pop();if(p!=null){location.hash=p;hist.length=hist.length}else go("accueil")},noop(){},retry:()=>render(),closeSheet(){$("#sheet").hidden=true},
+  go,back(){sens=-1;const p=hist.pop();if(p!=null){location.hash=p;hist.length=hist.length}else go("accueil")},noop(){},retry:()=>render(),closeSheet(){$("#sheet").hidden=true},
   open:(s,v,m)=>openS(s,v,m),learn:(s,v)=>openS(s,v,"memo"),learn1:(s,v)=>openS(s,v,"memo","un"),unit(u){stopA();st.unit=u;const[a]=rng();st.v=u==="un"?Math.max(1,st.v):a;st.more=20;setPref("unit",{...pref("unit",{}),[st.s]:u});render()},suiv(){stopA();st.v=rng()[1]+1;if(unit()==="lot")st.unit="un";st.more=20;st.mode="memo";setPref("lv",st.v);render()},
   note(s,v){openS(s,parseInt(v),"etude",v==="1-"+SUR[s-1][3]?"tout":v.includes("-")?"pas":"un")},tenu(s,v){DB.up("n-"+s,o=>o[v].ok=o[v].ok?0:1);upd()},
   sent(i){const k=jk();DB.up("n-"+st.s,o=>{const f=(o[k]??={}).f??=[],x=SENT[i],p=f.indexOf(x);p<0?f.push(x):f.splice(p,1)});upd()},
