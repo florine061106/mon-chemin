@@ -95,7 +95,7 @@ hr{border:0;border-top:1px solid var(--line);margin:20px 0}
 .pgm{background:var(--tint)}.pgm .bar{background:var(--card);margin:14px 0}.pgm button{background:var(--card)!important}
 .jg{display:grid;gap:8px;width:100%;text-align:left;background:var(--card);color:var(--ink);font-weight:400;border-radius:18px;padding:14px 16px;margin:0 0 18px}
 .rds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 4px;padding:18px 8px!important}.rds button{background:none!important;color:var(--ink);padding:0;display:grid;justify-items:center;gap:6px;font-size:13px;font-weight:500;border-radius:12px;line-height:1.2}
-h1+.jg{margin-top:14px}.steps button{padding-left:4px!important;padding-right:4px!important;font-size:clamp(12.5px,3.6vw,15px)}
+h1+.jg{margin-top:14px}.steps button{flex:1 1 auto;min-width:0;padding-left:4px!important;padding-right:4px!important;font-size:clamp(12.5px,3.6vw,15px)}
 .li>svg{flex:none}
 /* Divers */
 .w{cursor:pointer;border-radius:8px}.w.ok{color:var(--nasal)}.w.near{color:var(--qalq);text-decoration:underline wavy;text-underline-offset:14px;text-decoration-thickness:1.5px}.w.miss{color:var(--red);text-decoration:line-through;text-decoration-thickness:1.5px}.hid .w:not(.see){color:transparent!important;background:var(--soft)}.hid .w:not(.see) span{color:transparent!important}
@@ -132,5 +132,5 @@ body.hastb #v{padding-bottom:calc(180px + env(safe-area-inset-bottom))}body.hast
 <div id="tb" hidden></div>
 <div id="sheet" role="dialog" aria-label="Détail" hidden><div></div></div>
 <div id="toast" role="status" hidden></div>
-<script>window.SEUL=1</script><script src="lib/adhan.js"></script><script src="data.js"></script><script src="recite.js"></script><script src="app.js"></script><script src="plus.js"></script><script src="jour.js"></script><script src="themes.js"></script><script src="tel.js"></script>
+<script>window.SEUL=1</script><script src="lib/adhan.js"></script><script src="data.js"></script><script src="recite.js"></script><script src="app.js"></script><script src="plus.js"></script><script src="jour.js"></script><script src="themes.js"></script><script src="voix.js"></script><script src="tel.js"></script>
 </body></html>
