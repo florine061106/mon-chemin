@@ -412,15 +412,15 @@ async function render(keep){
   const op=keep?[...V.querySelectorAll("details")].map(d=>d.open):null;
   if(/^s-\d+$/.test(r)){const s=+r.slice(2);if(s>=1&&s<=114)st.s=s;f=VIEW.sourate}
   else if(/^e-/.test(r))f=()=>VIEW.ep(r.slice(2));else if(/^r-/.test(r)&&RUB.some(x=>x[0]===r.slice(2)))f=()=>VIEW.rub(r.slice(2));
-  else if(/^h-/.test(r))f=()=>VIEW.mem(r.slice(2));else if(/^rou-/.test(r)&&ROU[r.slice(4)])f=()=>VIEW.routine(r.slice(4));else if(/^let-[1-7]$/.test(r))f=()=>VIEW.lettre(+r.slice(4));else if(/^taj-/.test(r)&&TJ[r.slice(4)])f=()=>VIEW.regle(r.slice(4));else if(/^d-/.test(r)&&DOUA.some(x=>x[0]===r.slice(2)))f=()=>VIEW.uned(r.slice(2));else if(/^f-/.test(r)&&FAC.some(x=>x[0]===r.slice(2)))f=()=>VIEW.unef(r.slice(2));else f=VIEW[{savoir:"podcasts",programme:"pas",plus:"notes",applis:"notes"}[r]||r]&&r[0]!=="_"&&!["ep","rub","sourate","uned","unef","mem","lettre","regle","routine"].includes(r)?VIEW[{savoir:"podcasts",programme:"pas",plus:"notes",applis:"notes"}[r]||r]:VIEW.accueil;
+  else if(/^h-/.test(r))f=()=>VIEW.mem(r.slice(2));else if(/^rou-/.test(r)&&ROU[r.slice(4)])f=()=>VIEW.routine(r.slice(4));else if(/^pg-/.test(r)&&PD(r.slice(3)))f=()=>VIEW.unpg(r.slice(3));else if(/^let-[1-7]$/.test(r))f=()=>VIEW.lettre(+r.slice(4));else if(/^taj-/.test(r)&&TJ[r.slice(4)])f=()=>VIEW.regle(r.slice(4));else if(/^d-/.test(r)&&DOUA.some(x=>x[0]===r.slice(2)))f=()=>VIEW.uned(r.slice(2));else if(/^f-/.test(r)&&FAC.some(x=>x[0]===r.slice(2)))f=()=>VIEW.unef(r.slice(2));else f=VIEW[{savoir:"podcasts",programme:"pas",plus:"notes",applis:"notes"}[r]||r]&&r[0]!=="_"&&!["ep","rub","sourate","uned","unef","mem","lettre","regle","routine","unpg"].includes(r)?VIEW[{savoir:"podcasts",programme:"pas",plus:"notes",applis:"notes"}[r]||r]:VIEW.accueil;
   let o;try{o=await f()}catch(e){console.error(e);o=["Erreur",`<h1>Cette page n'a pas pu s'ouvrir</h1><p style="margin-top:10px">Vérifie ta connexion, puis réessaie.</p><button class="p" data-a="retry">Réessayer</button>`]}
   if(n!==rn)return;
   V.innerHTML=o[1].replace(/ ([?!:;»])(?=[\s<,.]|$)/g,"\u00a0$1").replace(/« /g,"«\u00a0");$("#ttl").textContent=o[0];
   if(!keep&&r!==derR){V.className="";const T=["accueil","coran","priere","pas","douas"];if(derR!=null&&!T.includes(r)||sens<0){void V.offsetWidth;V.className=sens<0?"ar0":"av"}}derR=r;sens=1;
   if(op)V.querySelectorAll("details").forEach((d,i)=>{if(op[i]!=null)d.open=op[i]});
-  const tab=/^(s-|coran|taj|madd|let)/.test(r)?"coran":/^(priere|guide|wudu|dhikr|rou-|routines|reglages|facultatives|f-|seule|placer|h-)/.test(r)?"priere":/^(douas|d-|carnet)/.test(r)?"douas":/^(pas|e-|quiz|lexique|noms|calendrier|sunna|revue|podcasts|r-|nawawi)/.test(r)?"pas":r==="accueil"?"accueil":"";
+  const tab=/^(s-|coran|hadiths|h-ha-|taj|madd|let)/.test(r)?"coran":/^(priere|guide|wudu|dhikr|rou-|routines|reglages|facultatives|f-|seule|placer|h-)/.test(r)?"priere":/^(douas|d-|carnet)/.test(r)?"douas":/^(pas|e-|programmes|pg-|quiz|lexique|noms|calendrier|sunna|revue|podcasts|r-|nawawi)/.test(r)?"pas":r==="accueil"||r==="bilan"?"accueil":"";
   document.querySelectorAll("#nav button").forEach(b=>b.dataset.a==="go:"+tab?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
-  $("#top").hidden=["accueil","coran","priere","pas","douas"].includes(r);
+  $("#top").hidden=["accueil","coran","hadiths","priere","pas","douas"].includes(r);
   sync();barre();teinte();scrollTo(0,keep?y:0);if(st.ouv&&r==="priere"){const d=V.querySelector(`[data-k=${st.ouv}]`);st.ouv="";if(d){d.open=true;d.scrollIntoView({block:"center"})}}
 }
 function go(r){$("#sheet").hidden=true;if(route()===r)return render();hist.push(route());location.hash=r}
