@@ -418,7 +418,7 @@ async function render(keep){
   V.innerHTML=o[1].replace(/ ([?!:;»])(?=[\s<,.]|$)/g,"\u00a0$1").replace(/« /g,"«\u00a0");$("#ttl").textContent=o[0];
   if(!keep&&r!==derR){V.className="";const T=["accueil","coran","priere","pas","douas"];if(derR!=null&&!T.includes(r)||sens<0){void V.offsetWidth;V.className=sens<0?"ar0":"av"}}derR=r;sens=1;
   if(op)V.querySelectorAll("details").forEach((d,i)=>{if(op[i]!=null)d.open=op[i]});
-  const tab=/^(s-|coran|hadiths|h-ha-|taj|madd|let)/.test(r)?"coran":/^(priere|guide|wudu|dhikr|rou-|routines|reglages|facultatives|f-|seule|placer|h-)/.test(r)?"priere":/^(douas|d-|carnet)/.test(r)?"douas":/^(pas|e-|programmes|pg-|quiz|lexique|noms|calendrier|sunna|revue|podcasts|r-|nawawi)/.test(r)?"pas":r==="accueil"||r==="bilan"?"accueil":"";
+  const tab=/^(s-|coran|hadiths|h-ha-|taj|madd|let)/.test(r)?"coran":/^(priere|guide|wudu|dhikr|rou-|routines|reglages|facultatives|f-|seule|placer|h-)/.test(r)?"priere":/^(douas|d-|carnet)/.test(r)?"douas":/^(pas|e-|frise|programmes|pg-|quiz|lexique|noms|calendrier|sunna|revue|podcasts|r-|nawawi)/.test(r)?"pas":r==="accueil"||r==="bilan"?"accueil":"";
   document.querySelectorAll("#nav button").forEach(b=>b.dataset.a==="go:"+tab?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
   $("#top").hidden=["accueil","coran","hadiths","priere","pas","douas"].includes(r);
   sync();barre();teinte();scrollTo(0,keep?y:0);if(st.ouv&&r==="priere"){const d=V.querySelector(`[data-k=${st.ouv}]`);st.ouv="";if(d){d.open=true;d.scrollIntoView({block:"center"})}}
