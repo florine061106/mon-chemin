@@ -6,7 +6,7 @@ const SVH={"intention": ["IH", "L'imam Ibn Hajar rapporte l'avis d'Ibn Daqiq al-
 const VKS=new Set(VMOTS),VSH={},vsh=t=>[...t].reduce((a,c)=>a+c.codePointAt(0),0)%12;
 PA.push(...VTXT.filter(k=>!PA.includes(k)));
 const synth=key=>{const k=key.split(".")[0];return VTXT.includes(k)},vmot=t=>VKS.has(t);
-async function vbuf(t){const i=vsh(t);const o=await(VSH[i]??=fetch(`d/w${i}.json`).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).catch(e=>{delete VSH[i];throw e}));const b=atob(o[t]),u=new Uint8Array(b.length);for(let j=0;j<b.length;j++)u[j]=b.charCodeAt(j);return new Blob([u],{type:"audio/mpeg"})}
+async function vbuf(t){const i=vsh(t);const o=await(VSH[i]??=fetch(`d/w2-${i}.json`).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).catch(e=>{delete VSH[i];throw e}));const b=atob(o[t]),u=new Uint8Array(b.length);for(let j=0;j<b.length;j++)u[j]=b.charCodeAt(j);return new Blob([u],{type:"audio/mpeg"})}
 sayAr=async t=>{if(!vmot(t))return toast("Pas encore de voix pour ce mot.");stopA();const k=AU.tok;try{const b=await vbuf(t);if(k!==AU.tok)return;AU.el.onended=AU.el.onpause=AU.el.onerror=null;AU.el.src=URL.createObjectURL(b);AU.el.playbackRate=1;await AU.el.play()}catch(e){if(k===AU.tok)toast(e?.name==="NotAllowedError"?"Touche encore une fois pour autoriser le son.":"Le son n'a pas pu se charger. Vérifie ta connexion.")}};
 // Pas de bouton d'écoute quand il n'y a pas de voix
 new MutationObserver(()=>{for(const b of document.querySelectorAll('[data-a^="ar:"]:not([hidden])'))if(!vmot(b.dataset.a.slice(3)))b.hidden=true}).observe(document.body,{childList:true,subtree:true});
