@@ -1,0 +1,445 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mon chemin//Rappels//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mon chemin : programme
+NAME:Mon chemin : programme
+X-APPLE-CALENDAR-COLOR:#D42A67
+COLOR:crimson
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:sourate-112@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270114T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-Ikhlas
+DESCRIPTION:Allah est Un\, sans enfant et sans égal.\nOuvre « Mon chem
+ in » : tes tâches du jour sont prêtes\, et chacune te dit pourquoi 
+ la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-Ikhlas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-108@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270115T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-Kawthar
+DESCRIPTION:Allah donne beaucoup : prie et remercie.\nOuvre « Mon chem
+ in » : tes tâches du jour sont prêtes\, et chacune te dit pourquoi 
+ la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-Kawthar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-103@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270116T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-'Asr
+DESCRIPTION:Tout le monde est perdant\, sauf ceux qui croient\, font le b
+ ien et s'encouragent.\nOuvre « Mon chemin » : tes tâches du jour s
+ ont prêtes\, et chacune te dit pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-'Asr
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-110@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270117T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : An-Nasr
+DESCRIPTION:Quand la victoire arrive\, on loue Allah et on demande pardon
+ .\nOuvre « Mon chemin » : tes tâches du jour sont prêtes\, et cha
+ cune te dit pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : An-Nasr
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-113@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270118T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-Falaq
+DESCRIPTION:On demande protection contre le mal qui vient de dehors.\nOuv
+ re « Mon chemin » : tes tâches du jour sont prêtes\, et chacune t
+ e dit pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-Falaq
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-114@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270119T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : An-Nas
+DESCRIPTION:On demande protection contre les mauvaises pensées.\nOuvre 
+ « Mon chemin » : tes tâches du jour sont prêtes\, et chacune te d
+ it pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : An-Nas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-111@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270120T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-Masad
+DESCRIPTION:L'argent et la famille ne sauvent pas celui qui fait le mal.\
+ nOuvre « Mon chemin » : tes tâches du jour sont prêtes\, et chacu
+ ne te dit pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-Masad
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-106@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270121T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Quraysh
+DESCRIPTION:Allah nourrit et met en sécurité : c'est Lui qu'on adore.\
+ nOuvre « Mon chemin » : tes tâches du jour sont prêtes\, et chacu
+ ne te dit pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Quraysh
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-105@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270122T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-Fil
+DESCRIPTION:Allah a protégé la Kaaba contre une armée et son éléphan
+ t.\nOuvre « Mon chemin » : tes tâches du jour sont prêtes\, et ch
+ acune te dit pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-Fil
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-109@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270123T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-Kafirun
+DESCRIPTION:À chacun sa religion\, sans forcer personne.\nOuvre « Mon 
+ chemin » : tes tâches du jour sont prêtes\, et chacune te dit pourq
+ uoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-Kafirun
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-107@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270124T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-Ma'un
+DESCRIPTION:Prier sans aider les autres n'a pas de sens.\nOuvre « Mon c
+ hemin » : tes tâches du jour sont prêtes\, et chacune te dit pourqu
+ oi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-Ma'un
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-1@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270101T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-Fatihah
+DESCRIPTION:Un merci\, puis une demande : le droit chemin. Elle résume 
+ tout le Coran.\nOuvre « Mon chemin » : tes tâches du jour sont pr
+ êtes\, et chacune te dit pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-Fatihah
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-104@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270102T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-Humazah
+DESCRIPTION:Malheur à celui qui se moque et qui compte son argent.\nOuvr
+ e « Mon chemin » : tes tâches du jour sont prêtes\, et chacune te
+  dit pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-Humazah
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-102@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270103T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : At-Takathur
+DESCRIPTION:Vouloir toujours plus fait oublier l'essentiel.\nOuvre « Mo
+ n chemin » : tes tâches du jour sont prêtes\, et chacune te dit pou
+ rquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : At-Takathu
+ r
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-101@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270104T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-Qari'ah
+DESCRIPTION:Les actes seront pesés.\nOuvre « Mon chemin » : tes tâ
+ ches du jour sont prêtes\, et chacune te dit pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-Qari'ah
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-100@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270105T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-'Adiyat
+DESCRIPTION:L'être humain est ingrat et aime trop l'argent.\nOuvre « M
+ on chemin » : tes tâches du jour sont prêtes\, et chacune te dit po
+ urquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-'Adiyat
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-99@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270106T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Az-Zalzalah
+DESCRIPTION:Le moindre bien sera vu\, le moindre mal aussi.\nOuvre « Mo
+ n chemin » : tes tâches du jour sont prêtes\, et chacune te dit pou
+ rquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Az-Zalzala
+ h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-97@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270107T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-Qadr
+DESCRIPTION:Une nuit qui vaut mieux que mille mois.\nOuvre « Mon chemin
+  » : tes tâches du jour sont prêtes\, et chacune te dit pourquoi la
+  faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-Qadr
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-95@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270108T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : At-Tin
+DESCRIPTION:Allah a créé l'être humain dans la plus belle forme.\nOuvr
+ e « Mon chemin » : tes tâches du jour sont prêtes\, et chacune te
+  dit pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : At-Tin
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-94@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270109T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Ash-Sharh
+DESCRIPTION:Avec la difficulté vient la facilité\, dit deux fois.\nOuvr
+ e « Mon chemin » : tes tâches du jour sont prêtes\, et chacune te
+  dit pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Ash-Sharh
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-93@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270110T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Ad-Duhaa
+DESCRIPTION:Ton Seigneur ne t'a pas abandonnée.\nOuvre « Mon chemin 
+ » : tes tâches du jour sont prêtes\, et chacune te dit pourquoi la f
+ aire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Ad-Duhaa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-92@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270111T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-Layl
+DESCRIPTION:Nos efforts diffèrent. Donner rend le chemin facile.\nOuvre 
+ « Mon chemin » : tes tâches du jour sont prêtes\, et chacune te d
+ it pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-Layl
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-91@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270112T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Ash-Shams
+DESCRIPTION:Celui qui purifie son âme a réussi.\nOuvre « Mon chemin 
+ » : tes tâches du jour sont prêtes\, et chacune te dit pourquoi la f
+ aire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Ash-Shams
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sourate-87@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270113T180000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=24
+SUMMARY:Ton programme du jour t'attend. Sourate du jour : Al-A'la
+DESCRIPTION:Glorifie ton Seigneur. La vie dernière est meilleure.\nOuvre
+  « Mon chemin » : tes tâches du jour sont prêtes\, et chacune te 
+ dit pourquoi la faire.
+URL:https://florine061106.github.io/mon-chemin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Ton programme du jour t'attend. Sourate du jour : Al-A'la
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -364,7 +364,7 @@ prieres:[
 ["Il faut qu'on en reparle : la prière","Coran de Ton cœur, épisode 54","Remettre la prière à sa place, à partir du Coran.",sp("episode","6BVPegydugGaAlzVWse6xg"),[]],
 ["Une prière avec le cœur","Coran de Ton cœur, épisode 98","La différence entre un corps qui bouge et un cœur présent, avec les ablutions, l'adhan et les horaires.",sp("episode","7wYsOt3xbq5enW3z5M4DxI"),[]],
 ["Ton vendredi, raconté par Allah","Coran de Ton cœur, épisode 70","La prière du vendredi à partir de la sourate Al-Jumu'a.",sp("episode","07HJYaimVxkSab2kt5WUGE"),[]],
-["Pourquoi 'Isha est si tard en été ?","L'Islam dans l'Histoire","2 minutes.",yi("La-prire-de-Isha-en-t---Pourquoi-est-ce-tard-e3ll3gk"),[]]],
+["Pourquoi 'Isha est si tard en été ?","L'Islam dans l'Histoire","Pourquoi la dernière prière tombe si tard quand les jours sont longs. 2 minutes.",yi("La-prire-de-Isha-en-t---Pourquoi-est-ce-tard-e3ll3gk"),[]]],
 hadith:[
 ["Les 40 hadiths de Nawawi","Salmi Younes","Un hadith par épisode, très court, en français.",sp("show","39z8K5JkDQ9s9rP0xQAGuv"),[["Hadith 1","https://creators.spotify.com/pod/show/salmi-younes1/episodes/Hadith-n1-e1uml3u"],["Hadith 7","https://podcasters.spotify.com/pod/show/salmi-younes1/episodes/Hadith-n7-e1umku2"],["Hadith 9","https://creators.spotify.com/pod/profile/salmi-younes1/episodes/Hadith-n9-e1umkrr"]]],
 ["Les 40 hadiths, par groupes de dix","Revivification du cœur","Les 42 hadiths lus en quatre épisodes.","https://creators.spotify.com/pod/show/revivification-coeur",[["Hadiths 21 à 30","https://creators.spotify.com/pod/show/revivification-coeur/episodes/Les-40-hadiths-De-limam-An-Nawawi-21-----30-e2e3ic7"]]],

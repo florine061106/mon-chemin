@@ -1,0 +1,1118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mon chemin//Rappels//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mon chemin : promesses
+NAME:Mon chemin : promesses
+X-APPLE-CALENDAR-COLOR:#D42A67
+COLOR:crimson
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:prom-souv-0@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270114T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : dis 33 fois « Subhana Llah »
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : dis 33 fois « Subhana Llah »
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-souv-1@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270101T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : dis 33 fois « Al-hamdu lillah »
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : dis 33 fois « Al-hamdu lillah »
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-souv-2@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270102T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : dis 33 fois « Allahu akbar »
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : dis 33 fois « Allahu akbar »
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-souv-3@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270103T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : dis « La ilaha illa Llah » dix fois\,
+  lentement
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : dis « La ilaha illa Llah » dix fo
+ is\, lentement
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-souv-4@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270104T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : dis « Subhana Llahi wa bihamdih » en 
+ marchant
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : dis « Subhana Llahi wa bihamdih »
+  en marchant
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-souv-5@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270105T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : dis « La hawla wa la quwwata illa billa
+ h » quand c'est dur
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : dis « La hawla wa la quwwata illa b
+ illah » quand c'est dur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-souv-6@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270106T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : dis « Bismillah » avant chaque chose 
+ que tu commences
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : dis « Bismillah » avant chaque ch
+ ose que tu commences
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-souv-7@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270107T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : dis « Allahumma salli 'ala Muhammad »
+  dix fois
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : dis « Allahumma salli 'ala Muhammad
+  » dix fois
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-souv-8@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270108T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : récite Al-Ikhlas trois fois
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : récite Al-Ikhlas trois fois
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-souv-9@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270109T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : répète un nom d'Allah que tu aimes
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : répète un nom d'Allah que tu aimes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-souv-10@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270110T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : reste assise une minute de plus après ta
+  prière
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : reste assise une minute de plus aprè
+ s ta prière
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-souv-11@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270111T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : écoute une courte sourate\, sans rien fa
+ ire d'autre
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : écoute une courte sourate\, sans rie
+ n faire d'autre
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-souv-12@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270112T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : éteins le téléphone cinq minutes et pe
+ nse à Lui
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : éteins le téléphone cinq minutes e
+ t pense à Lui
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-souv-13@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270113T073000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Souviens-toi d'Allah : dis le dhikr du matin\, même une seule p
+ hrase
+DESCRIPTION:Pourquoi ? Souviens-toi de Lui\, et il se souvient de toi (A
+ l-Baqarah 2:152).\nC'est le dhikr : dire Son nom\, penser à Lui\, au m
+ ilieu de tout le reste. En échange\, Allah parle de toi auprès des ang
+ es\, dit un hadith (al-Bukhari et Muslim).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Souviens-toi d'Allah : dis le dhikr du matin\, même une seu
+ le phrase
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-0@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270114T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : demande-Lui une chose très précise
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : demande-Lui une chose très précise
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-1@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270101T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : fais une demande en prosternation\, à la procha
+ ine prière
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : fais une demande en prosternation\, à la pr
+ ochaine prière
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-2@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270102T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : demande pour tes parents
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : demande pour tes parents
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-3@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270103T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : demande pour une amie\, sans le lui dire
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : demande pour une amie\, sans le lui dire
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-4@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270104T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : demande un cœur qui reste ferme dans la foi
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : demande un cœur qui reste ferme dans la foi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-5@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270105T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : demande la santé et la paix pour ta maison
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : demande la santé et la paix pour ta maison
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-6@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270106T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : demande-Lui de l'aide pour ce qui te fait peur
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : demande-Lui de l'aide pour ce qui te fait pe
+ ur
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-7@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270107T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : demande un savoir utile
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : demande un savoir utile
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-8@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270108T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : demande entre l'adhan et la prière
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : demande entre l'adhan et la prière
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-9@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270109T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : demande le bien ici\, et le bien après
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : demande le bien ici\, et le bien après
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-10@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270110T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : demande-Lui de te faciliter la prière
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : demande-Lui de te faciliter la prière
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-11@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270111T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : demande pour quelqu'un qui est malade
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : demande pour quelqu'un qui est malade
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-12@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270112T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : relis ton carnet de douas et refais-en une
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : relis ton carnet de douas et refais-en une
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-inv-13@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270113T120000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Invoque Allah : demande en français\, avec tes mots à toi
+DESCRIPTION:Pourquoi ? Invoque-Le\, et il te répond (Ghafir 40:60).\nL'
+ invocation (du'a)\, c'est Lui parler et Lui demander. Sa réponse peut 
+ être ce que tu demandes\, un mal évité\, ou une récompense gardée p
+ our plus tard\, dit un hadith (Ahmad).
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Invoque Allah : demande en français\, avec tes mots à toi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-0@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270114T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : trouve trois choses qui vont bien
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : trouve trois choses qui vont bien
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-1@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270101T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : remercie-Le pour ta santé\, un organe à la fo
+ is
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : remercie-Le pour ta santé\, un organe à l
+ a fois
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-2@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270102T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : dis « Al-hamdu lillah » après avoir bu ou 
+ mangé
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : dis « Al-hamdu lillah » après avoir bu
+  ou mangé
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-3@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270103T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : remercie quelqu'un : c'est aussi remercier All
+ ah
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : remercie quelqu'un : c'est aussi remercier
+  Allah
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-4@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270104T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : remercie-Le pour une difficulté qui est passé
+ e
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : remercie-Le pour une difficulté qui est pa
+ ssée
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-5@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270105T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : écris une chose dont tu es fière
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : écris une chose dont tu es fière
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-6@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270106T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : remercie-Le pour une personne que tu aimes
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : remercie-Le pour une personne que tu aimes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-7@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270107T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : partage un peu de ce que tu as
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : partage un peu de ce que tu as
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-8@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270108T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : regarde le ciel et dis « Al-hamdu lillah »
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : regarde le ciel et dis « Al-hamdu lillah
+  »
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-9@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270109T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : remercie-Le d'avoir un toit ce soir
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : remercie-Le d'avoir un toit ce soir
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-10@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270110T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : remercie-Le pour ce que tu as appris cette sema
+ ine
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : remercie-Le pour ce que tu as appris cette 
+ semaine
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-11@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270111T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : prends soin d'une chose que tu possèdes
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : prends soin d'une chose que tu possèdes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-12@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270112T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : ne te plains de rien pendant une heure
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : ne te plains de rien pendant une heure
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-merci-13@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270113T163000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Remercie Allah : dis « Al-hamdu lillah » même si la journé
+ e est moyenne
+DESCRIPTION:Pourquoi ? Remercie-Le\, et il augmente Ses bienfaits (Ibrah
+ im 14:7).\nC'est le shukr\, la gratitude : la sentir dans le cœur\, la
+  dire\, et utiliser ses bienfaits pour faire du bien.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Remercie Allah : dis « Al-hamdu lillah » même si la jou
+ rnée est moyenne
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-0@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270114T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : dis « Astaghfiru Llah » dix fois\,
+  doucement
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : dis « Astaghfiru Llah » dix fo
+ is\, doucement
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-1@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270101T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : dis « Astaghfiru Llah » cent fois 
+ avant de dormir
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : dis « Astaghfiru Llah » cent f
+ ois avant de dormir
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-2@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270102T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : pense à une erreur du jour et confie-
+ la-Lui
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : pense à une erreur du jour et con
+ fie-la-Lui
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-3@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270103T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : dis la plus belle demande de pardon (s
+ ayyid al-istighfar)
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : dis la plus belle demande de pardo
+ n (sayyid al-istighfar)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-4@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270104T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : demande pardon à quelqu'un que tu as 
+ blessé
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : demande pardon à quelqu'un que tu
+  as blessé
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-5@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270105T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : pardonne à quelqu'un ce soir
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : pardonne à quelqu'un ce soir
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-6@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270106T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : demande pardon pour une prière faite 
+ trop vite
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : demande pardon pour une prière fa
+ ite trop vite
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-7@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270107T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : demande pardon pour tes parents aussi
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : demande pardon pour tes parents au
+ ssi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-8@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270108T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : demande pardon pour une parole de trop
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : demande pardon pour une parole de 
+ trop
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-9@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270109T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : choisis une petite chose à arrêter d
+ emain
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : choisis une petite chose à arrêt
+ er demain
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-10@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270110T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : dis « Rabbi ghfir li » dans ta der
+ nière prière
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : dis « Rabbi ghfir li » dans ta
+  dernière prière
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-11@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270111T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : dis les mots d'Adam et de Hawwa
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : dis les mots d'Adam et de Hawwa
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-12@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270112T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : demande pardon\, puis fais une bonne a
+ ction
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : demande pardon\, puis fais une bon
+ ne action
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prom-pard-13@mon-chemin
+DTSTAMP:20261231T120000Z
+DTSTART:20270113T203000
+DURATION:PT5M
+RRULE:FREQ=DAILY;INTERVAL=14
+SUMMARY:Demande pardon à Allah : endors-toi en disant « Astaghfiru Ll
+ ah »
+DESCRIPTION:Pourquoi ? Demande pardon\, et il éloigne le châtiment (Al
+ -Anfal 8:33).\nC'est l'istighfar. Le verset parle des gens de La Mecque
+  : tant que l'on demande pardon\, Allah n'envoie pas Son châtiment. De
+ s savants y voient une protection toujours valable.
+URL:https://florine061106.github.io/mon-chemin/#promesses
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:PT0S
+DESCRIPTION:Demande pardon à Allah : endors-toi en disant « Astaghfir
+ u Llah »
+END:VALARM
+END:VEVENT
+END:VCALENDAR
